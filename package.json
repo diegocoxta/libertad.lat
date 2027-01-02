@@ -26,7 +26,7 @@
     "eslint-config-next": "^16.5.1",
     "geist": "^1.10.0",
     "sharp": "^0.35.6",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   },
   "diegocoxta/npm-cool-off-upgrade": {
